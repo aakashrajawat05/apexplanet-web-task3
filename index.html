@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Styling & JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚀 Advanced Styling & JavaScript</h1>
+
+  <!-- ==== IMAGE CAROUSEL ==== -->
+  <section>
+    <h2>🌟 Image Carousel</h2>
+    <div class="carousel">
+      <img src="https://picsum.photos/900/400?random=1" class="active" alt="Slide 1">
+      <img src="https://picsum.photos/900/400?random=2" alt="Slide 2">
+      <img src="https://picsum.photos/900/400?random=3" alt="Slide 3">
+
+      <div class="controls">
+        <button id="prev">❮</button>
+        <button id="next">❯</button>
+      </div>
+
+      <div class="indicators">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== API JOKE SECTION ==== -->
+  <section>
+    <h2>🎭 Fetch a Random Joke</h2>
+    <p id="joke">Click the button below to see a fun joke!</p>
+    <button class="fetch-btn" onclick="getJoke()">Get Joke</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
